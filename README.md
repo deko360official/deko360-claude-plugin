@@ -55,3 +55,5 @@ Only the workspace you choose when signing in (or all of yours, if you pick that
 The plugin itself is only instructions and the address above. It runs no code on your computer.
 
 [Privacy policy](https://deko360.com/privacy) · [Terms](https://deko360.com/terms) · support@deko360.com
+
+Licensed under [Apache 2.0](LICENSE). The DEKO360 name, logo and icon are not part of the licence.
