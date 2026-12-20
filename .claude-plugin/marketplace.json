@@ -1,0 +1,12 @@
+{
+  "name": "deko360",
+  "description": "DEKO360 for Claude",
+  "owner": { "name": "DEKO360", "url": "https://deko360.com" },
+  "plugins": [
+    {
+      "name": "deko360",
+      "source": "./",
+      "description": "Build 360° virtual tours, VR images and albums from your own 360° photos, then publish and share them."
+    }
+  ]
+}
