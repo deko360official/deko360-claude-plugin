@@ -1,7 +1,7 @@
 {
   "name": "deko360",
   "displayName": "DEKO360",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Build 360° virtual tours, VR images and albums on DEKO360 from your own 360° photos, then publish and share them, by asking Claude.",
   "author": { "name": "DEKO360", "url": "https://deko360.com" },
   "homepage": "https://deko360.com",

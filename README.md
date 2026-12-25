@@ -27,12 +27,13 @@ https://deko360.com/api/mcp
 { "mcpServers": { "deko360": { "url": "https://deko360.com/api/mcp" } } }
 ```
 
-A connector on its own has all the DEKO360 tools. The plugin adds three skills that tell Claude how to use them well.
+A connector on its own has all the DEKO360 tools. The plugin adds four skills that tell Claude how to use them well.
 
 ## Try
 
 - "Make a virtual tour from the 360° photos in this folder. It's a two-bedroom apartment."
 - "Upload this 360° photo and give me a link I can send to a client."
+- "Make my living room VR image life-size in the headset."
 - "Which of my tours are public? Put a password on the beach house one."
 - "Link the kitchen and the dining room in my apartment tour."
 
@@ -42,6 +43,7 @@ A connector on its own has all the DEKO360 tools. The plugin adds three skills t
 |---|---|---|
 | See your tours, VR images and albums | Yes | Yes |
 | Create tours, upload 360° photos, rename, publish | Yes | Yes |
+| Make VR images life-size in a headset | Yes | Yes |
 | Floors, rooms and links between scenes | In the DEKO360 editor | Yes |
 | Floor plan, viewer settings, branding | In the DEKO360 editor | Yes |
 | Albums, passwords, private links, export, delete | On the DEKO360 website | Yes |
