@@ -9,7 +9,7 @@ You need a DEKO360 account. A free one works.
 **Claude Code**
 
 ```
-claude plugin marketplace add idevN/deko360-claude-plugin
+claude plugin marketplace add deko360official/deko360-claude-plugin
 claude plugin install deko360@deko360
 ```
 
